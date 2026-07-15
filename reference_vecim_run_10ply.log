@@ -1,0 +1,34 @@
+Log file created at: 2026/06/08 00:11:59
+Running on machine: ADMINISTRATOR
+Running duration (h:mm:ss): 0:00:00
+Log line format: [IWEF]yyyymmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I20260608 00:11:59.874305  1632 main.cpp:21] Config file loaded.
+I20260608 00:12:00.339689  1632 main.cpp:36] Load 367305 facade points. 
+I20260608 00:12:00.360669  1632 main.cpp:70]  /***3D facade plane detection and projection generation.***/ 
+I20260608 00:14:13.518444  1632 ransac_detection.cpp:431] 39 detected planes, 78716 unassigned points.
+I20260608 00:14:13.518566  1632 ransac_detection.cpp:440] ransac regularization angle: 5
+I20260608 00:14:13.714677  1632 ransac_detection.cpp:509] 39 lines are generated. 
+I20260608 00:14:13.714726  1632 ransac_detection.cpp:511] Facade detection and projection time: 133.354s
+I20260608 00:14:13.824964  1632 main.cpp:87]  /***Hypothesis generation.***/ 
+I20260608 00:14:13.825050  1632 hypothesis_generator.cpp:160] Ave distance between points and lines: 0.00878264
+I20260608 00:14:13.947958  1632 hypothesis_generator.cpp:215] 37 times satisify close distance and angle. 2 times satisify enough points.
+I20260608 00:14:13.948017  1632 hypothesis_generator.cpp:220] 2 lines are merged.
+I20260608 00:14:13.950894  1632 hypothesis_generator.cpp:435] Generate 587 hypothesis segments, 349 intersecting points.
+I20260608 00:14:13.950936  1632 main.cpp:100]  /***Segments Selection.***/ 
+I20260608 00:14:13.961108  1632 segment_selection.cpp:40] Max distance between points and lines after merging: 0.0206421
+I20260608 00:14:15.174102  1632 segment_selection.cpp:45] Points density: 0.0022346
+I20260608 00:14:15.174393  1632 segment_selection.cpp:63] bbox_length: 71.7823
+I20260608 00:14:15.174412  1632 segment_selection.cpp:64] total_points: 288589
+I20260608 00:14:15.174420  1632 segment_selection.cpp:65] coeff_data_fitting: 0.5
+I20260608 00:14:15.174427  1632 segment_selection.cpp:66] coeff_coverage: 804.068
+I20260608 00:14:15.174433  1632 segment_selection.cpp:67] coeff_complexity: 248.071
+I20260608 00:14:34.450982  1632 segment_selection.cpp:97] Point supporting down.
+I20260608 00:14:35.159608  1632 segment_selection.cpp:129] Point coverage down
+I20260608 00:14:35.161608  1632 segment_selection.cpp:141] #Total variables: 1285
+I20260608 00:14:35.170910  1632 segment_selection.cpp:270] #Total constraints: 2147
+I20260608 00:14:35.170962  1632 segment_selection.cpp:273] Solving the binary program. Please wait...
+I20260608 00:14:36.066926  1632 segment_selection.cpp:278] Solving the binary program done. 
+I20260608 00:14:36.067009  1632 segment_selection.cpp:300] 116 segments are selected.
+I20260608 00:14:37.632702  1632 segment_selection.cpp:373]  Optimization Time: 23.682s
+I20260608 00:14:37.634877  1632 main.cpp:140] Floorplan-only mode: skip floor/ceiling/facade mesh, cylinder, and merge stages.
+I20260608 00:14:37.634913  1632 main.cpp:141] Total time: 157.76s

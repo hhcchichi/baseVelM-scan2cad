@@ -1,0 +1,3 @@
+source_remote=https://github.com/3dv-casia/VecIM.git
+source_commit=4077078df19febc0e992d1504f20e864390d6b4a
+note=GitHub direct clone/archive download failed in this environment; exported clean files with git archive from the existing official clone HEAD.

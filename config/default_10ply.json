@@ -1,0 +1,53 @@
+{
+  "input_cloud": "G:\\HuaFa\\0325shiyan\\0326shiyan\\data\\input\\10.ply",
+  "output_root": "outputs",
+  "run_name": "scene_10ply_5_25_20_l3_03_beta_05",
+  "vecim_exe": "bin\\Facade.exe",
+  "preprocess": {
+    "voxel_size": 0.03,
+    "normal_radius": 0.15,
+    "normal_max_nn": 30,
+    "normal_z_max": 0.35,
+    "z_low_percentile": 2.0,
+    "z_high_percentile": 98.0,
+    "floor_ceiling_normal_z_min": 0.82,
+    "seed": 7,
+    "max_facade_points": 0
+  },
+  "beam_filter": {
+    "enabled": true,
+    "grid_size": 0.25,
+    "max_top_only_span": 1.10,
+    "high_dominance_ratio": 0.80,
+    "min_cell_points": 6,
+    "min_low_points": 1,
+    "min_mid_points": 1,
+    "min_high_points": 1,
+    "low_height_ratio": 0.35,
+    "mid_height_ratio": 0.70
+  },
+  "vecim_params": {
+    "facade_ransac_min_points": 1000,
+    "facade_ransac_epsilon": 0.02,
+    "facade_ransac_normal_threshold": 0.90,
+    "facade_ransac_cluster_epsilon": 0.50,
+    "facade_ransac_probability": 0.001,
+    "facade_ransac_cos_angle": 0.08,
+    "facade_ransac_angle": 5.0,
+    "regularize_extend_ratio": 2.0,
+    "regularize_angle_thred": 25.0,
+    "regularize_num_thred": 20.0,
+    "lambda_data_fitting": 0.50,
+    "lambda_model_coverage": 0.20,
+    "lambda_model_complexity": 0.30,
+    "segment_alpha": 15.0,
+    "height_lambda_data_fitting": 0.50,
+    "height_lambda_model_coverage": 0.50,
+    "height_lambda_model_complexity": 0.20
+  },
+  "export": {
+    "scale": 80.0,
+    "padding_meter": 0.60
+  }
+}
+
